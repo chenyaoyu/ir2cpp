@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{1A1BD16F-BBB4-35D8-B662-BC9D887A5A87}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ir2cpp_runtime</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ir2cpp_runtime.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ir2cpp_runtime</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ir2cpp_runtime.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ir2cpp_runtime</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ir2cpp_runtime.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ir2cpp_runtime</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ir2cpp_runtime.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ir2cpp_runtime</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;IR2CPP_ARCH_X64;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;IR2CPP_ARCH_X64;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;IR2CPP_ARCH_X64;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;IR2CPP_ARCH_X64;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;IR2CPP_ARCH_X64;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;IR2CPP_ARCH_X64;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;IR2CPP_ARCH_X64;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;IR2CPP_ARCH_X64;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\tools\cmake\bin\cmake.exe -SE:/pro/il2cpp_compiler/ir2cpp_rt_u3d -BE:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build --check-stamp-file E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\tools\cmake\share\cmake-4.0\Modules\CMakeASMInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeASMLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeASMCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeCXXCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeRCCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\tools\cmake\bin\cmake.exe -SE:/pro/il2cpp_compiler/ir2cpp_rt_u3d -BE:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build --check-stamp-file E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\tools\cmake\share\cmake-4.0\Modules\CMakeASMInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeASMLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeASMCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeCXXCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeRCCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\tools\cmake\bin\cmake.exe -SE:/pro/il2cpp_compiler/ir2cpp_rt_u3d -BE:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build --check-stamp-file E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\tools\cmake\share\cmake-4.0\Modules\CMakeASMInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeASMLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeASMCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeCXXCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeRCCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\tools\cmake\bin\cmake.exe -SE:/pro/il2cpp_compiler/ir2cpp_rt_u3d -BE:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build --check-stamp-file E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\tools\cmake\share\cmake-4.0\Modules\CMakeASMInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeASMLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU-ASM.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-GNU.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;D:\tools\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeASMCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeCXXCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeRCCompiler.cmake;E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\4.0.0-rc2\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\IrDeserializer.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\MetadataLoader.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\TypeRegistry.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\MethodRegistry.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\FieldRegistry.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\Interpreter.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\InstHandlers.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\StackFrame.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\CallDispatcher.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\GenericMethodCache.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\RuntimeSignatureParser.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\StaticFieldStorage.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\UnityInterop.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\bridge\AotBridge.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\DheManager.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\VersionChecker.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\DllLoader.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\VTablePatcher.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\gc\GCIntegration.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\gc\ObjectAllocator.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\gc\WriteBarrier.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\IrRuntime.cpp" />
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\arch\TrampolineX64.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\build\ZERO_CHECK.vcxproj">
+      <Project>{47A41141-09A5-3D00-B547-09A6D9109280}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

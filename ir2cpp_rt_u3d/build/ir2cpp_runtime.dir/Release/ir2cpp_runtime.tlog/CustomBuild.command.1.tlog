@@ -1,0 +1,10 @@
+^E:\PRO\IL2CPP_COMPILER\IR2CPP_RT_U3D\CMAKELISTS.TXT
+setlocal
+D:\tools\cmake\bin\cmake.exe -SE:/pro/il2cpp_compiler/ir2cpp_rt_u3d -BE:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build --check-stamp-file E:/pro/il2cpp_compiler/ir2cpp_rt_u3d/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

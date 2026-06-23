@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\IrDeserializer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\MetadataLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\TypeRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\MethodRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\FieldRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\Interpreter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\InstHandlers.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\StackFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\CallDispatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\GenericMethodCache.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\RuntimeSignatureParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\StaticFieldStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\UnityInterop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\bridge\AotBridge.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\DheManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\VersionChecker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\DllLoader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\dhe\VTablePatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\gc\GCIntegration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\gc\ObjectAllocator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\gc\WriteBarrier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\IrRuntime.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\src\arch\TrampolineX64.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\pro\il2cpp_compiler\ir2cpp_rt_u3d\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7A3B9FB7-D28B-31CD-918D-0E410C16494D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

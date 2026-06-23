@@ -1,0 +1,10 @@
+^E:\PRO\IL2CPP_COMPILER\IR2CPP_U3D\BUILD\CMAKEFILES\A84F42D158E138EF084B85DB76F2E072\GENERATE.STAMP.RULE
+setlocal
+D:\tools\cmake\bin\cmake.exe -SE:/pro/il2cpp_compiler/ir2cpp_u3d -BE:/pro/il2cpp_compiler/ir2cpp_u3d/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/pro/il2cpp_compiler/ir2cpp_u3d/build/ir2cpp_compiler.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

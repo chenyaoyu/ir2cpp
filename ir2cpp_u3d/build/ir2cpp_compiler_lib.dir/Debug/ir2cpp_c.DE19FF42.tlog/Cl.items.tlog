@@ -1,0 +1,9 @@
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\IlParser.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\IlParser.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\IlToIrConverter.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\IlToIrConverter.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\IrOptimizer.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\IrOptimizer.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\IrSerializer.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\IrSerializer.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\DllPackager.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\DllPackager.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\PeMetadataParser.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\PeMetadataParser.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\SignatureParser.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\SignatureParser.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\AssemblyResolver.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\AssemblyResolver.obj
+E:\pro\il2cpp_compiler\ir2cpp_u3d\src\IrCompiler.cpp;E:\pro\il2cpp_compiler\ir2cpp_u3d\build\ir2cpp_compiler_lib.dir\Debug\IrCompiler.obj
